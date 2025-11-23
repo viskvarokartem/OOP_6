@@ -1,0 +1,44 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36511.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Mathfuncsdll", "Mathfuncsdll\Mathfuncsdll.vcxproj", "{BC18A9A9-065F-481F-A7CE-8A13F782AB9F}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Myexecrefsdll", "Myexecrefsdll\Myexecrefsdll.vcxproj", "{2742F90F-C125-4FEF-A3DE-0365005D20A7}"
+	ProjectSection(ProjectDependencies) = postProject
+		{BC18A9A9-065F-481F-A7CE-8A13F782AB9F} = {BC18A9A9-065F-481F-A7CE-8A13F782AB9F}
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BC18A9A9-065F-481F-A7CE-8A13F782AB9F}.Debug|x64.ActiveCfg = Debug|x64
+		{BC18A9A9-065F-481F-A7CE-8A13F782AB9F}.Debug|x64.Build.0 = Debug|x64
+		{BC18A9A9-065F-481F-A7CE-8A13F782AB9F}.Debug|x86.ActiveCfg = Debug|Win32
+		{BC18A9A9-065F-481F-A7CE-8A13F782AB9F}.Debug|x86.Build.0 = Debug|Win32
+		{BC18A9A9-065F-481F-A7CE-8A13F782AB9F}.Release|x64.ActiveCfg = Release|x64
+		{BC18A9A9-065F-481F-A7CE-8A13F782AB9F}.Release|x64.Build.0 = Release|x64
+		{BC18A9A9-065F-481F-A7CE-8A13F782AB9F}.Release|x86.ActiveCfg = Release|Win32
+		{BC18A9A9-065F-481F-A7CE-8A13F782AB9F}.Release|x86.Build.0 = Release|Win32
+		{2742F90F-C125-4FEF-A3DE-0365005D20A7}.Debug|x64.ActiveCfg = Debug|x64
+		{2742F90F-C125-4FEF-A3DE-0365005D20A7}.Debug|x64.Build.0 = Debug|x64
+		{2742F90F-C125-4FEF-A3DE-0365005D20A7}.Debug|x86.ActiveCfg = Debug|Win32
+		{2742F90F-C125-4FEF-A3DE-0365005D20A7}.Debug|x86.Build.0 = Debug|Win32
+		{2742F90F-C125-4FEF-A3DE-0365005D20A7}.Release|x64.ActiveCfg = Release|x64
+		{2742F90F-C125-4FEF-A3DE-0365005D20A7}.Release|x64.Build.0 = Release|x64
+		{2742F90F-C125-4FEF-A3DE-0365005D20A7}.Release|x86.ActiveCfg = Release|Win32
+		{2742F90F-C125-4FEF-A3DE-0365005D20A7}.Release|x86.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {DD86578C-C25E-47EC-991D-19B404CEC080}
+	EndGlobalSection
+EndGlobal
